@@ -1,5 +1,7 @@
 # Libre Office Kotlin Script Converter
 
+The project is deprecated. Use https://github.com/fiddlededee/unidoc-lo-converter instead.
+
 This script allows to convert Open Document Flat XML format (`fodt`) files to `odt`, `pdf` and `docx` formats. 
 
 It has minimum functions and almost no error handling because as a script can be easily tailored to convert in a required way any Open Document files or, in fact, any file that can be opened by [LibreOffice](https://www.libreoffice.org/). 
